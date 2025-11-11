@@ -41,6 +41,7 @@ Design & Prototyping: Cisco Packet Tracer
 This project was initially designed and prototyped as a hybrid application intended to connect directly to a live network built in Cisco Packet Tracer. The goal was for the Python script to use the Network Controller's REST API to manage the virtual hardware.
 
 Due to local machine and firewall configuration challenges, the project was pivoted to a full-simulation model. The Packet Tracer network serves as the design blueprint and defines the rules, IPs, and logic. The final Python application is a self-contained tool that perfectly simulates all network automation and monitoring tasks, making it fully portable and functional without any complex network setup.
+
 🏃 How to Run
 This project is 100% self-contained and does not require Cisco Packet Tracer to run.
 
