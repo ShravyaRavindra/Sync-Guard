@@ -1,0 +1,11 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Database file
+*.db
+
+# Backup files
+*.txt
